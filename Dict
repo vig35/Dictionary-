@@ -1,0 +1,9 @@
+d={0:"cat", 1:"rat"}
+
+f={2:"bell",3:"milk"}
+
+(d.update(f))
+
+print (d)
+
+print(d.values())
